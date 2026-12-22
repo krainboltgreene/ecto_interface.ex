@@ -1,7 +1,41 @@
+# To get started with Dependabot version updates, you'll need to specify which
+# package ecosystems to update and where the package manifests are located.
+# Please see the documentation for all configuration options:
+# https://help.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
+
 version: 2
+
 updates:
-  - package-ecosystem: mix
-    directory: "/"
+  - package-ecosystem: "mix" # See documentation for possible values
+    groups:
+      cldr:
+        patterns:
+          - "ex_cldr*"
+      ecto:
+        patterns:
+          - "ecto*"
+      phoenix:
+        patterns:
+          - "phoenix*"
     schedule:
-      interval: daily
-    open-pull-requests-limit: 10
+      interval: "daily"
+    cooldown:
+      semver-patch-days: 1
+      semver-minor-days: 9
+      semver-major-days: 30
+  - package-ecosystem: "npm" # See documentation for possible values
+    schedule:
+      interval: "daily"
+    cooldown:
+      semver-patch-days: 1
+      semver-minor-days: 9
+      semver-major-days: 30
+    groups:
+      ox:
+        dependency-type: "development"
+        patterns:
+          - "ox*"
+  - package-ecosystem: "github-actions" # See documentation for possible values
+    directory: "/.github/workflows/" # Location of package manifests
+    schedule:
+      interval: "daily"

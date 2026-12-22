@@ -40,7 +40,7 @@ defmodule EctoInterface.MixProject do
       {:ecto_sqlite3, "~> 0.18.0", only: [:docs, :dev, :test]},
       {:postgrex, "~> 0.20", optional: true},
       {:credo, "~> 1.7", only: [:docs, :dev, :test]},
-      {:ex_doc, "~> 0.37.2", only: [:docs, :dev]},
+      {:ex_doc, "~> 0.40.5", only: [:docs, :dev]},
       {:earmark, "~> 1.2", only: [:docs, :dev]},
       {:inch_ex, "~> 2.0", only: [:dev, :test]},
       {:calendar, "~> 1.0", only: :test},

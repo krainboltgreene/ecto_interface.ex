@@ -37,7 +37,7 @@ defmodule EctoInterface.MixProject do
       {:phoenix_pubsub, "~> 2.1", optional: true},
       {:slugy, "~> 4.1", optional: true},
       {:ecto_sql, "~> 3.0", only: [:docs, :dev, :test]},
-      {:ecto_sqlite3, "~> 0.18.0", only: [:docs, :dev, :test]},
+      {:ecto_sqlite3, "~> 0.27.0", only: [:docs, :dev, :test]},
       {:postgrex, "~> 0.20", optional: true},
       {:credo, "~> 1.7", only: [:docs, :dev, :test]},
       {:ex_doc, "~> 0.37.2", only: [:docs, :dev]},
